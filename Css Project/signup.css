@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.icons span {
+  font-size: 26px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+/* Center Form */
+.form-container {
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-box {
+  background: #2e2e2e;
+  padding: 40px;
+  width: 430px;
+  border-radius: 8px;
+}
+
+.signup-box h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.sub-text {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.sub-text a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.signup-btn a{
+  color: wheat;
+  text-decoration: none;
+}
+
+.signup-box input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #555;
+  padding: 12px;
+  font-size: 15px;
+  color: white;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.signup-btn {
+  width: 100%;
+  background: red;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  margin-top: 5px;
+  cursor: pointer;
+  color: white;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.or {
+  text-align: center;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* Social Buttons */
+.social-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.social-btns button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.fb { background: #1877f2; }
+.google { background: #e53935; }
+.twitter { background: #1da1f2; }
